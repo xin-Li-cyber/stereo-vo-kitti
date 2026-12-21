@@ -1,0 +1,15 @@
+%YAML:1.0
+# data
+# set to your KITTI sequence directory (must contain calib.txt, image_0/, image_1/)
+# e.g. dataset_dir: /home/yourname/data/kitti/05
+dataset_dir: /path/to/KITTI/05
+
+# camera intrinsics
+camera.fx: 517.3
+camera.fy: 516.5
+camera.cx: 325.1
+camera.cy: 249.7
+
+num_features: 150
+num_features_init: 50
+num_features_tracking: 50
